@@ -1,0 +1,14 @@
+cipher_text="fbehu"
+key =3
+plain_text=" "
+for i in range(len(cipher_text)):
+    x=cipher_text[i]
+    if x==" ":
+        plain_text=" " 
+    elif x.islower():
+        p =chr((ord(x)-key-97)%26+97)
+        plain_text+=p
+    else:
+        p =chr((ord(x)-key-65)%26+65)
+        plain_text=p
+print(plain_text)
